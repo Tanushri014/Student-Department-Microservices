@@ -34,7 +34,9 @@ Two Spring Boot services registered on Eureka that communicate using OpenFeign.
 | GET | `http://localhost:8082/api/students/exists/department/{deptId}` |
 
 ## Screenshot: Eureka dashboard
-![Both services up](screenshots/eureka.png)
+![Both services up]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5814f265-233c-4e6a-9da8-a99439470d7a" />
+
 
 ## Postman collection
 See `postman/Eureka_Student_departments.postman_collection.json`.
